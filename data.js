@@ -32,6 +32,14 @@ window.SITE = {
         "src": "emily-image.jpg",
         "alt": "A figure woven from golden threads stands beside a circular Celtic-knot maze that tightens toward a glowing spiral at its center. Threads run from the figure to a carpet, a chair and a tattooed hand at the edges.",
         "caption": "The maze that is in the center gradually becomes more intertwined as you go to the center. This complexity is shown through the intricacy of the gold lines that are shown. Not only that, these small threads connecting to the maze are connected to not only the person’s mind and body, but the carpet, the chair, and the tattooed hand. Specifically, the human body is made out of these golden threads, which shows how they are a product of these connections. The tattooed hand and the patterned carpet share Gell’s comment on complex patterns, while the chair is a personification of Scarry’s work. Finally, at the center there is a serpent that represents Milton’s connection to Gell’s work touching on the themes of deception."
+      },
+      "arc": {
+        "1": "Gell’s sand-drawing story is about skill, not feeling, so consciousness may not be doing the work.",
+        "2": "With the team, read Westworld through Gell: agency spreads from makers into what they make.",
+        "3": "Changed course: Gell’s moving patterns and distributed person actually support phenomenality.",
+        "4": "Narrowed the claim: Gell explains our attachment to objects, a relational self, yet the felt pull of a pattern still does causal work.",
+        "5": "Tested it against Milton: the same felt hold of a pattern can protect, like knotwork, or deceive, like the serpent.",
+        "6": "Concluded that phenomenality may matter less as what we are than as what moves us."
       }
     },
     {
@@ -43,6 +51,14 @@ window.SITE = {
         "src": "sakib-image.jpg",
         "alt": "A sketched person sits inside a many-sided maze as golden arrows branch out from their head toward different paths, with a small snake coiled along one branch.",
         "caption": "I created this image using Gemini to visually represent my argument from Builds 3–5 about deliberation, consciousness, and the struggle between external influences and personal choice. The person sitting inside the maze represents consciousness, while the branching pathways represent the different interpretations and possibilities that a person must consider before making a decision. This connects to Gell's Art and Agency, where complex patterns capture our attention and create cognitive obstacles that encourage us to reconsider what we see. I wanted the maze to show that deliberation involves more than simply reacting to these patterns; it requires recognizing their influence and consciously questioning which path to follow. I also included a snake along one of the branches to connect my argument to Milton's Paradise Lost, where Satan, disguised as a serpent, influences Eve's decisions through temptation. The snake represents how external influences can shape our choices even when we believe we are acting freely. By having the pathways extend outward from the person's mind, I wanted to emphasize my central argument: consciousness is not just about recognizing different possibilities, but about understanding what influences our decisions and whether we can truly control them."
+      },
+      "arc": {
+        "1": "Knowing a maze has a way through is different from seeing it; consciousness works through interpretation.",
+        "2": "With the team, read Westworld through Gell: agency spreads from makers into what they make.",
+        "3": "Defined deliberation as comparing interpretations over time, inside the constraints a pattern sets.",
+        "4": "Faced the objection that patterns explain deliberation away, and answered that recognizing a failure can redirect attention.",
+        "5": "Satan shows that understanding an influence is not controlling it; deliberation counts when it changes the response.",
+        "6": "Concluded that consciousness may not free us from every cause, but it can change how we respond to one."
       }
     },
     {
@@ -54,6 +70,14 @@ window.SITE = {
         "src": "alejandro-image.jpg",
         "alt": "A profile of a head whose brain is drawn as a golden maze, facing a framed mirror that repeats the same head and maze-brain again and again into the distance.",
         "caption": "This image portrays a person whose brain is shaped like a maze recursively observing himself, illustrating the aspect of consciousness of reflexivity. The image of the observer being captivated by the maze pattern in his own brain reflects the idea of how decorated surfaces may influence one into being aware of one’s awareness."
+      },
+      "arc": {
+        "1": "Gell’s decoration is “animated”: agency lives in the relations between motifs.",
+        "2": "With the team, read Westworld through Gell: agency spreads from makers into what they make.",
+        "3": "Objects can have agency without consciousness, and can make viewers aware of their own looking.",
+        "4": "Conceded that being captivated is not self-awareness; reflexivity is noticing that you are lost in the pattern.",
+        "5": "Brought in Scarry: consciousness meets parts of itself outside the body and can redirect what happens next.",
+        "6": "Concluded that reflexivity is awareness of our own experience through an object, and a chance to change what follows."
       }
     },
     {
@@ -65,6 +89,14 @@ window.SITE = {
         "src": "nidhi-image.jpg",
         "alt": "A luminous figure stands among drifting photographs, letters and keepsakes, with glowing branch-like threads spreading from their body toward other figures who hold the patterned design on the central figure’s arm.",
         "caption": "My principal argument centered on reconsolidation and how our identities can continue to be shaped beyond our biological lives. I discussed this idea through Gell's concept of material traces and how objects can preserve aspects of a person's identity after death. In the image, the photographs and objects represent past experiences and memories, while the branching threads represent how these experiences can influence the future. The central figure represents consciousness selecting what is carried forward, while the other figures show how a person's identity and choices can continue to influence others even after they are gone. Additionally, the design on the central figure’s arm, which is then held by other figures on the right side, is meant to represent the kolam tattoos and the way that they carry on a person’s legacy through the way others continue to interact with them."
+      },
+      "arc": {
+        "1": "Against Libet’s readout model: when a pattern halts perception, we animate it and treat it as a mind.",
+        "2": "With the team, read Westworld through Gell: agency spreads from makers into what they make.",
+        "3": "Turned to reconsolidation: can a kolam tattoo carry a person’s continuity after death?",
+        "4": "Answered that selection is distributed across the wearer, the living and the demon, with objects preserving a choice.",
+        "5": "Set the Bhagavad Gita against Gell: both doubt that a single “I” makes these selections alone.",
+        "6": "Ended on a question: could consciousness shape events without performing any single action?"
       }
     },
     {
@@ -76,6 +108,14 @@ window.SITE = {
         "src": "leah-image.jpg",
         "alt": "A weaver works on a patterned tapestry while a woman beside it looks at the weaving, with ribbons of color and small images streaming between maker, artwork and viewer.",
         "caption": "Agency originates in the creator, becomes materially embedded in the artwork, and is encountered and transformed through the viewer's phenomenological experience. The artwork is not an autonomous subject but a mediator of an ongoing, unfinished relationship between creator and viewer. Perception of an artwork is unique to an individual, and the emotions, thoughts, and takeaways they receive are dependent on their life and phenomenological experience."
+      },
+      "arc": {
+        "1": "Aesthetic choices come less from conscious intent than from culture and the agency we give objects.",
+        "2": "With the team, read Westworld through Gell: agency spreads from makers into what they make.",
+        "3": "Turned to phenomenality: an artwork carries its maker’s agency, and each viewer’s encounter decides how it lands.",
+        "4": "Added Scarry’s chair: phenomenality lets consciousness imagine alternatives and reshape reality.",
+        "5": "Reworked the argument around causality: imagined alternatives become material conditions.",
+        "6": "Concluded that agency moves between creators, objects and viewers."
       }
     },
     {
@@ -87,6 +127,14 @@ window.SITE = {
         "src": "robert-image.jpg",
         "alt": "A young man seen from behind, with a serpent coiled around his shoulders whispering in his ear, stands where a glowing path splits in two: one way winds through a patterned labyrinth with figures retracing their steps, the other runs over cracked, mirrored tiles toward a glowing apple and a distant temple, while faces in profile look on from above.",
         "caption": "This image illustrates how narration allows consciousness to connect past experiences with imagined futures, influencing present decisions. The labyrinth represents Gell’s patterns, where repeated failures encourage further inquiry, while the serpent symbolizes Satan’s influence on Eve, showing how external persuasion can create mistaken expectations. The two paths demonstrate that narration can either sustain the pursuit of understanding or produce confidence without genuine knowledge."
+      },
+      "arc": {
+        "1": "Where does a mind end? Gell’s lime container and Ford acting through Bernard blur whose agency is acting.",
+        "2": "With the team, read Westworld through Gell: agency spreads from makers into what they make.",
+        "3": "Shifted from where agency comes from to what patterns do: they prompt narration.",
+        "4": "Answered the objection: disorienting patterns still allow narration once a failure changes what we try next.",
+        "5": "Eve shows narration can produce confidence without knowledge, yet imagined futures shape action either way.",
+        "6": "Concluded that narration is not an escape from causality, but a way imagined futures shape present choices."
       }
     }
   ],
@@ -123,7 +171,7 @@ window.SITE = {
       "title": "Awareness without control",
       "summary": "Our second group build pulls the six qualities together, one paragraph each, and concludes that consciousness may not free us from every cause, but it can change how we respond to one. Each member’s own contribution follows the team essay.",
       "paragraphs": [
-        "Throughout our builds, we challenged the assumption that consciousness exists entirely within the individual, but Gell demonstrates how artworks extend human agency beyond the body. Through phenomenality, we experience objects not simply as passive creations, but as material expressions of another person's intentions, emotions, and experiences. We also recognize that our own interpretations give these objects new meanings and consequences. Like Scarry's understanding of making, Gell suggests that consciousness can shape physical reality through creation and interaction. We therefore see agency as something that moves between creators, objects, and viewers, allowing subjective experience to influence the world beyond ourselves.",
+        "Throughout our builds, we challenged the assumption that consciousness exists entirely within the individual, but Gell demonstrates how artworks extend human agency beyond the body. Through phenomenality, we experience objects not simply as passive creations, but as material expressions of another person's intentions, emotions, and experiences. These objects allow us to encounter aspects of another person's consciousness that would otherwise remain inaccessible to us. We also recognize that our own interpretations give these objects new meanings and consequences, meaning their significance is not limited to the intentions of their creators. Like Scarry's understanding of making, Gell suggests that consciousness can shape physical reality through creation and interaction. The act of making allows internal thoughts and intentions to become something tangible, while the interaction with that creation allows those intentions to continue influencing others. We therefore see agency as something that moves between creators, objects, and viewers, allowing subjective experience to influence the world beyond ourselves.",
         "Building upon this relationship between objects and human experience, we begin by questioning whether external influences can also shape our internal sense of self. Gell's Art and Agency supports our ideas of phenomenality, the felt quality of Scarry's \"what it's like to be me,\" because Gell describes patterns that seem to move as our eyes scan them. However, closer reading complicated this interpretation. Gell uses feeling primarily to explain our attachment to objects, while his distributed person is a third-person record, not an internal experience. Yet if a pattern's hold can paralyze a demon in Gell’s and mislead Eve in Milton’s, then feeling does causal work. This shifted our understanding of phenomenality from simply experiencing the world to recognizing how those experiences can influence our actions.",
         "If external influences can shape our experiences, however, we must also consider how recognizing those influences affects our ability to reflect upon ourselves. Consider what happens when an artwork captures our attention. Gell shows that patterns can exert agency without possessing consciousness: their organization directs our eyes and shapes perception. Across our builds, we argue this influence becomes relevant to reflexivity when we recognize how our attention is guided. That recognition turns an immediate response into something we can examine and redirect. Our comparison with Scarry suggests that objects can extend the capacities through which we experience the world. Reflexivity, then, is not simply awareness of an object, but awareness of our own experience through encountering it—and a chance to change what follows.",
         "However, our discussions also challenged whether recognizing an influence necessarily allows us to resist it. Through Gell, we discovered that intricate patterns can hold our attention even when we understand why they are difficult to resolve. This challenged our earlier view that recognizing the limits of perception was enough for meaningful deliberation. Milton’s Satan reveals a further problem: he recognizes how pride shapes his choices, yet refuses to reconsider them. We therefore see deliberation not simply as awareness, but as the ability to question an influence and consider another response. Consciousness may not free us from every cause, but it can change how we respond to one.",

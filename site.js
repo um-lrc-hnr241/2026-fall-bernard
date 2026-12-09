@@ -31,6 +31,7 @@
     return html.split(/(<[^>]+>)/).map(function (part) { return part.charAt(0) === "<" ? part : part.replace(re, "<mark>$1</mark>"); }).join("");
   }
   function para(text, q) {
+    if (text.indexOf("?? ") === 0) return '<p class="subq">' + mark(titles(esc(text.slice(3))), q) + "</p>";
     if (text.indexOf("> ") === 0) return "<blockquote>" + mark(titles(esc(text.slice(2))), q) + "</blockquote>";
     if (/^[“"]/.test(text) && text.length > 300) return "<blockquote>" + mark(titles(esc(text)), q) + "</blockquote>";
     return "<p>" + mark(titles(esc(text)), q) + "</p>";
@@ -281,11 +282,12 @@
     var first = entries.filter(function (e) { return e.topic === "consciousness"; })[0];
     var html = '<header class="page-head"><div class="wrap"><nav class="crumbs"><a href="about.html">Team</a> / ' + esc(m.name) + "</nav><h1>" + esc(m.name) + "</h1>" +
       "<p>Writing on <b style=\"color:var(--brass);font-weight:500\">" + esc(m.quality.toLowerCase()) + "</b>: " + esc(m.qualityNote) + ".</p>" +
-            '<div class="actions"><a class="btn" href="#builds">' + (bs.length ? "Read builds" : "Builds") + '</a>' + (m.image ? '<a class="btn ghost" href="#image">See image</a>' : "") + '<a class="btn ghost" href="#journal">Read journal</a></div></div></header>';
+            '<div class="actions"><a class="btn" href="#argument">How the argument changed</a><a class="btn ghost" href="#builds">' + (bs.length ? "Read builds" : "Builds") + '</a>' + (m.image ? '<a class="btn ghost" href="#image">See image</a>' : "") + '<a class="btn ghost" href="#journal">Read journal</a></div></div></header>';
     if (m.image) {
       html += '<section class="section member-visual" id="image"><div class="wrap split"><figure><a class="frame zoom" href="' + esc(m.image.src) + '" target="_self" title="Open full size"><img src="' + esc(m.image.src) + '" alt="' + esc(m.image.alt) + '"></a><figcaption>Select the image to open it full size.</figcaption></figure>' +
         '<div class="prose"><h2>Picturing ' + esc(m.quality.toLowerCase()) + "</h2>" + m.image.caption.split(/\n+/).map(function (p) { return "<p>" + titles(esc(p)) + "</p>"; }).join("") + '<p class="muted" style="font-size:.95rem">Image and explanation by ' + esc(m.name) + ".</p></div></div></section>";
     }
+    html += arcHtml(m);
     html += '<section class="section" id="builds"><div class="wrap maze-layout"><div id="maze"></div><div><h2>Builds</h2>';
     html += bs.length ? bs.map(function (b) { return '<div class="build-row" data-n="' + b.n + '"><div class="num">' + esc(slotName(b.n)) + (shared(b) ? '<br><span class="tag">Group build</span>' : "") + '</div><div><h4><a href="' + buildUrl(b) + '">' + titles(esc(b.title)) + "</a></h4><p>" + titles(esc(b.summary)) + "</p></div></div>"; }).join("")
       : '<p class="empty">No builds posted yet. They will appear here as soon as they are added to <code>data.js</code>.</p>';
@@ -296,6 +298,7 @@
       "</div></section>";
     root.innerHTML = html;
     drawMaze($("#maze"), { member: id, link: function (n) { var b = build(id, n); return b ? buildUrl(b) : "builds.html?ring=" + n; } });
+    wireArc(m);
   };
 
   pages.about = function () {
@@ -303,13 +306,74 @@
     if (!holder) return;
     holder.innerHTML = S.members.map(function (m) {
       var e = J.entries.filter(function (x) { return x.member === m.id && x.topic === "consciousness"; })[0];
-      var said = e ? e.text[0].split(/(?<=\.)\s/).slice(0, 2).join(" ") : "";
+      var said = e ? e.text[0].replace(/^\?\? /, "").split(/(?<=\.)\s/).slice(0, 2).join(" ") : "";
       var c = posted(m.id).length;
       return '<div class="member-block"><div>' + (m.image ? '<a class="thumb" href="member.html?id=' + m.id + '#image"><img src="' + esc(m.image.src) + '" alt="' + esc(m.name) + '’s image for ' + esc(m.quality.toLowerCase()) + '" loading="lazy"></a>' : "") + '<h3><a href="member.html?id=' + m.id + '">' + esc(m.name) + '</a></h3><p class="muted">Writing on ' + esc(m.quality.toLowerCase()) + "</p></div><div>" +
         (said ? '<p class="said">' + esc(said) + '</p><p class="muted" style="font-size:.95rem">From the first journal entry: how I used to understand consciousness.</p>' : "") +
         '<p><a href="member.html?id=' + m.id + '">' + (c ? "Read " + plural(c, "build") + " and journal" : "Read journal") + "</a></p></div></div>";
     }).join("");
   };
+
+  pages.readings = function () {
+    var R = window.READINGS || [], list = $("#readings-list"), input = $("#readings-filter"), jump = $("#readings-jump"), count = $("#readings-count");
+    var topicLabel = {}; J.topics.forEach(function (t) { topicLabel[t.id] = t.label; });
+    function usedIn(r) {
+      var re = new RegExp(r.keywords.map(reEsc).join("|"), "i");
+      return S.builds.filter(function (b) { return re.test(b.paragraphs.join(" ") + (b.contributions || []).map(function (c) { return c.text; }).join(" ")); });
+    }
+    jump.innerHTML = R.map(function (r) { return '<a href="#r-' + r.id + '">' + esc(r.name) + "</a>"; }).join("");
+    function card(r, q) {
+      var bs = usedIn(r), js = r.journals.filter(function (id) { return topicLabel[id] && J.entries.some(function (e) { return e.topic === id; }); });
+      var used = bs.length > 12 ? '<p class="muted">Cited in every one of our builds. <a href="builds.html?q=' + encodeURIComponent(r.keywords[0]) + '">See them all</a></p>'
+        : bs.length ? '<p class="used">' + bs.map(function (b) { return '<a href="' + buildUrl(b) + '">' + esc(byline(b) === "the whole team" ? "Team" : byline(b).split(" ")[0]) + ", Build " + b.n + "</a>"; }).join("") + "</p>" : "";
+      var jl = js.length ? '<p class="used">' + js.map(function (id) { return '<a href="journals.html?topic=' + id + '">' + esc(topicLabel[id]) + "</a>"; }).join("") + "</p>" : "";
+      return '<article class="reading" id="r-' + r.id + '"><header><h2>' + mark(esc(r.name), q) + (r.team ? ' <span class="tag">Our team reading</span>' : "") + '</h2><p class="cite">' + mark(esc(r.author), q) + ", <em>" + mark(esc(r.title), q) + "</em></p></header>" +
+        '<p class="r-summary">' + mark(titles(esc(r.summary)), q) + "</p>" +
+        (r.terms.length ? '<dl class="terms">' + r.terms.map(function (t) { return "<dt>" + mark(esc(t[0]), q) + "</dt><dd>" + mark(esc(t[1]), q) + "</dd>"; }).join("") + "</dl>" : "") +
+        ((used || jl) ? '<div class="where">' + (used ? "<h3>In our builds</h3>" + used : "") + (jl ? "<h3>In our journals</h3>" + jl : "") + "</div>" : "") + "</article>";
+    }
+    function render() {
+      var q = input.value.trim();
+      var shown = R.filter(function (r) { return !q || matches([r.name, r.author, r.title, r.summary].concat(r.terms.map(function (t) { return t.join(" "); })).join(" "), q); });
+      list.innerHTML = shown.length ? shown.map(function (r) { return card(r, q); }).join("") : '<p class="empty">No reading mentions “' + esc(q) + '”. Try an author’s name or a term like “index”.</p>';
+      count.textContent = shown.length + " of " + R.length + " readings";
+    }
+    input.value = param("q"); input.addEventListener("input", render); render();
+    if (location.hash) { var t = $(location.hash); if (t) setTimeout(function () { t.scrollIntoView(); }, 30); }
+  };
+
+  function arcHtml(m) {
+    if (!m.arc) return "";
+    var steps = S.slots.map(function (s) { return { n: s.n, b: build(m.id, s.n), text: m.arc[String(s.n)] }; }).filter(function (x) { return x.text; });
+    if (!steps.length) return "";
+    return '<section class="section arc-section" id="argument"><div class="wrap"><div class="section-head"><h2>How the argument changed</h2><span class="muted">Select a build to see where the thinking went</span></div>' +
+      '<div class="arc" data-member="' + m.id + '"><div class="arc-steps" role="tablist" style="--n:' + steps.length + '">' + steps.map(function (x, i) {
+        return '<button type="button" role="tab" class="arc-step" data-i="' + i + '" aria-selected="' + (i === 0) + '"><span class="arc-n">' + x.n + '</span><span class="arc-label">' + esc(slotName(x.n)) + (x.b && shared(x.b) ? "<small>Group</small>" : "") + "</span></button>";
+      }).join("") + '</div><div class="arc-panel" role="tabpanel" aria-live="polite"></div></div></div></section>';
+  }
+  function wireArc(m) {
+    var root = $(".arc"); if (!root) return;
+    var steps = S.slots.map(function (s) { return { n: s.n, b: build(m.id, s.n), text: m.arc[String(s.n)] }; }).filter(function (x) { return x.text; });
+    var panel = $(".arc-panel", root), btns = $all(".arc-step", root);
+    function show(i) {
+      btns.forEach(function (b, j) { b.setAttribute("aria-selected", j === i ? "true" : "false"); b.classList.toggle("past", j < i); });
+      var x = steps[i];
+      panel.innerHTML = '<p class="arc-kicker">' + esc(slotName(x.n)) + (x.b ? ": " + titles(esc(x.b.title)) : "") + '</p><p class="arc-text">' + titles(esc(x.text)) + "</p>" +
+        '<div class="arc-nav">' + (i > 0 ? '<button type="button" class="linkish" data-go="' + (i - 1) + '">Previous build</button>' : "") +
+        (x.b ? '<a href="' + buildUrl(x.b) + '">Read ' + esc(slotName(x.n)) + "</a>" : "") +
+        (i < steps.length - 1 ? '<button type="button" class="linkish" data-go="' + (i + 1) + '">Next build</button>' : "") + "</div>";
+    }
+    root.addEventListener("click", function (e) {
+      var b = e.target.closest(".arc-step"); if (b) return show(+b.getAttribute("data-i"));
+      var g = e.target.closest("[data-go]"); if (g) show(+g.getAttribute("data-go"));
+    });
+    root.addEventListener("keydown", function (e) {
+      var cur = btns.findIndex(function (b) { return b.getAttribute("aria-selected") === "true"; });
+      if (e.key === "ArrowRight" && cur < btns.length - 1) { show(cur + 1); btns[cur + 1].focus(); }
+      if (e.key === "ArrowLeft" && cur > 0) { show(cur - 1); btns[cur - 1].focus(); }
+    });
+    show(0);
+  }
 
   pages.search = function () {
     var q = param("q").trim(), out = $("#results"), head = $("#results-head");
@@ -328,7 +392,13 @@
       if (!matches(all, q)) return;
       var t = J.topics.filter(function (x) { return x.id === e.topic; })[0];
       var p = e.text.filter(function (x) { return matches(x, q); })[0] || e.prompt;
-      res.push({ kind: "Journal entry by " + member(e.member).name, title: t.label, url: "journals.html?topic=" + e.topic + "&q=" + encodeURIComponent(q) + "&m=" + e.member, html: snippet(p.replace(/^> /, ""), q), score: 1 });
+      res.push({ kind: "Journal entry by " + member(e.member).name, title: t.label, url: "journals.html?topic=" + e.topic + "&q=" + encodeURIComponent(q) + "&m=" + e.member, html: snippet(p.replace(/^(> |\?\? )/, ""), q), score: 1 });
+    });
+    (window.READINGS || []).forEach(function (r) {
+      var hay = [r.name, r.author, r.title, r.summary].concat(r.terms.map(function (t) { return t.join(": "); })).join(" ");
+      if (!matches(hay, q)) return;
+      var t = r.terms.filter(function (x) { return matches(x.join(" "), q); })[0];
+      res.push({ kind: "Reading", title: r.name + ": " + r.title, url: "readings.html#r-" + r.id, html: t ? "<b>" + mark(esc(t[0]), q) + "</b>: " + mark(esc(t[1]), q) : snippet(r.summary, q), score: 8 });
     });
     res.sort(function (a, b) { return (b.score || 10) - (a.score || 10); });
     head.textContent = plural(res.length, "result") + " for “" + q + "”";

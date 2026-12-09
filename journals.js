@@ -1,4 +1,5 @@
-/* Journal entries. Each entry: member id, topic id, the prompt, and paragraphs. */
+/* Journal entries. Each entry: member id, topic id, the prompt, and paragraphs.
+   A paragraph starting with "?? " shows as a question; one starting with "> " shows as a quote. */
 window.JOURNALS = {
  "topics": [
   {
@@ -76,6 +77,26 @@ window.JOURNALS = {
   {
    "id": "undertaking",
    "label": "A sustained undertaking that changed me"
+  },
+  {
+   "id": "elias",
+   "label": "Elias and Dunning: where do our desires come from?"
+  },
+  {
+   "id": "regulated",
+   "label": "Westworld as regulated excitement"
+  },
+  {
+   "id": "memento",
+   "label": "Memento: Leonard, Lenny, Jaynes and Augustine"
+  },
+  {
+   "id": "integrity",
+   "label": "Academic integrity, growth and critical thinking"
+  },
+  {
+   "id": "larmore",
+   "label": "Larmore: past selves and overlapping strands"
   }
  ],
  "entries": [
@@ -1001,6 +1022,297 @@ window.JOURNALS = {
    "prompt": "Identify one sustained undertaking in your life that ended up changing your view of who you were.",
    "text": [
     "After taking OChem at the University of Michigan, I saw that I was not the big chemist guy who I thought I was in high school, which changed my perception of myself. I started seeing myself more like a social science kind of person, and I ended up deviating from chemistry to psychology."
+   ]
+  },
+  {
+   "member": "emily",
+   "topic": "elias",
+   "prompt": "How might Elias’s arguments challenge the assumption that our emotions and choices originate entirely within ourselves? Are we conscious of the social forces shaping what we want?",
+   "text": [
+    "Elias challenges the assumption that our emotions and choices originate entirely within ourselves by commenting on the impact of our historical story and nature as well. A lot of the emotions that we feel in the moment are a product of our memory or timeline of thought and feeling from our past experiences. And I think that we are not super conscious of the social forces that shape what we want because it is something that happens rather habitually. If we have to deliberate about these social forces they are not as impactful nor useful. Also, the way that we develop this ability is a product of us learning these things from when we were younger, therefore making it more of an impact that is not something we have to intentionally create in our own head."
+   ]
+  },
+  {
+   "member": "emily",
+   "topic": "integrity",
+   "prompt": "Take a moment to think about the concept of academic integrity",
+   "text": [
+    "?? What does it actually mean?",
+    "I think that academic integrity means being honest and truthful in your work. At the end of the day, it is being true to the things that you actually did yourself, and being honest in the entire process. If you follow directions, communicate effectively, and be honest with yourself and the professor, you will have academic integrity.",
+    "?? Can it be measured? How, or why not?",
+    "This is something hat is hard to be measured. It is something that can be seen physically with AI checks, but sometimes it is not able to be measured. But, I think that is the point of academic integrity, that the student themselves has to be responsible for the honesty of their work.",
+    "?? How does it relate to one’s character? Identity?",
+    "It relates to one’s character because it shares your own values and beliefs. It shares the way that you choose to be honest with those around you and yourself, which can actually change the things that you identify yourself with.",
+    "?? Has the availability of Artificial Intelligence changed the nature of Academic Integrity?",
+    "It has made it harder for some people to remain aligned with this idea of academic integrity, because it has become increasingly easy to use other resources in place of our thoughts and ideas. But, I think that this is actually important to note, because in some ways it can also increase our awareness of what academic integrity truly is, which can change our response.",
+    "?? Why are you here, at university?",
+    "I am here to gain new insight and knowledge on the things that I want to pursue in my future, as well as take this opportunity to grow as a student and a person. I find college to be a privilege and not everyone gets to experience that, so it is important to know the true reason of why I am here.",
+    "?? Under what circumstances in your life have you learned the most?",
+    "I have learned the most about myself in times of struggle, with things as small as a bad grade, an argument, or someone actually telling me how they thought I could have improved.",
+    "?? Does real growth require real effort and struggle?",
+    "I think that the answer to this is yes. I think that this is important because it is when the most self reflection can occur.",
+    "?? What is critical thinking? Can you do it? Does it matter?",
+    "Thinking thoughtfully and through complicated processes. I think that this is the part of our society that people are afraid that AI is going to replace eventually."
+   ]
+  },
+  {
+   "member": "emily",
+   "topic": "larmore",
+   "prompt": "Larmore on past selves, careful choices and overlapping strands",
+   "text": [
+    "?? Take a version of yourself from years ago who seems almost like a stranger. What path of choices leads from that person to you now? Does Larmore’s idea that you can still claim that person as yours, by retracing the path, ring true?",
+    "While I do think that a lot of how I have changed has to do with the events and circumstances of life, I also think that it has to do with growing up. When you grow up and mature I think I learned more things about myself, and being able to go through those events in life can shape you to become a different person. I think that Larmore’s idea that you can still claim that person as yours is true, I don’t look back and think that is an entirely different person when I see them in my own vision now.",
+    "?? Recall a time when the sensible, careful choice turned out worse than a more impulsive one would have. Would you reproach yourself for having been so careful? Why or why not?",
+    "I think a lot of times this has to do with things that are just frightening on the outside, and end up being a fear I built up in my own head. I think this is for things related to adventure, like jumping off cliffs, or trying new things. I do think that a lot of times it is important to be careful and think, but dwelling in your uncertainty can also be a very bad thing as well.",
+    "?? Larmore says your identity is woven from overlapping strands, not one line from birth to death. Pick two or three strands in your own life ( a hobby, relationship, or belief), and describe where they overlap. Is there one that you think has run the longest?",
+    "The most obvious strand in my own life is the relationship that I have with my family. I think that this has been a strand that has been very involved in my life for a long time. Not only that, my love to be outgoing has been something implemented to me that is important. This can tie into the relationships that I also have with people, such as my family or my friends. Or things like listening to music, which has been so incremental in my life since I was young."
+   ]
+  },
+  {
+   "member": "alejandro",
+   "topic": "elias",
+   "prompt": "How might Elias’s arguments challenge the assumption that our emotions and choices originate entirely within ourselves? Are we conscious of the social forces shaping what we want?",
+   "text": [
+    "Elias’s arguments challenge this assumption by explaining how aristocratic romanticism originates from what those aristocrats lacked in court life, therefore exposing how the desires of the people from certain civilizations are largely shaped by their circumstances."
+   ]
+  },
+  {
+   "member": "alejandro",
+   "topic": "regulated",
+   "prompt": "How might Elias and Dunning interpret the park as an extension of modern society’s need for regulated excitement? Does the apparent freedom of the park actually depend upon an elaborate system of self control?",
+   "text": [
+    "The Westworld park offers an escape from reality to the guests with the excitement of violence but without the risk – an extension and parallel to real world activities people use to cope with the everyday requirement of constant self-control, such as sports and videogames."
+   ]
+  },
+  {
+   "member": "alejandro",
+   "topic": "memento",
+   "prompt": "Memento: Who are Lenny and Leonard Shelby?",
+   "text": [
+    "?? Who is Lenny Shelby?",
+    "Lenny is the ‘short-term’ varying version of the character. He is the one that wears the clothes of Jimmy Grant and drives a Jag. He is based on the tattoos and notes he writes for himself that contextualize him to who he is supposed to be and what he is supposed to be doing at any given instant. His name is Lenny because that is what his wife used to call him, despite his dislike for the nickname. The use of the name Lenny, however, may be a reference to who he is coerced to be, a disliked nickname he has no control over that people force onto him.",
+    "?? Who is Leonard Shelby?",
+    "Leonard is the ‘long-term’ version of the character. He is who he was before the injury, and all that is composed by his long-term memories.",
+    "?? How would Jaynes answer these questions?",
+    "I suppose Jaynes may view Leonard as the god side of the bicameral, the one that is deeper within oneself; and Lenny as the person who listens and relies on this god’s voice.",
+    "?? How does Leonard’s experience illuminate and/or challenge Augustine’s understanding of the relationship between memory and the self?",
+    "Leonard’s experience illuminates Augustine’s understanding of the relationship between memory and the self by exposing the importance of memory in defining the self by demonstrating how his condition exposes him to be manipulated and reshaped against his will."
+   ]
+  },
+  {
+   "member": "alejandro",
+   "topic": "integrity",
+   "prompt": "Academic integrity",
+   "text": [
+    "I think academic integrity means exercising honest actions that don’t violate the trust of our evaluators and professors. This means avoiding practices like plagiarism and other kinds of cheating that would deny them the ability to properly evaluate my learning and growth in a subject. Having integrity reflects one’s honesty and commitment to learning and shows what their goals are, as well – if a student decides to cheat instead of working hard, they are proving that their goal is not to learn, but to only get the recognition that comes with it."
+   ]
+  },
+  {
+   "member": "leah",
+   "topic": "regulated",
+   "prompt": "How might Elias and Dunning interpret the Westworld park as an extension of modern society’s need for regulated excitement?",
+   "text": [
+    "I believe they would interpret it as an evolved form of the releases and activities Elias described, such as hunting. As stated by William, in the park guests can do whatever they want with no judgment, consequences, or record of their actions. This acts as a sort of outlet for any emotions or inner turmoil they might be feeling. For example if they have a demanding boss, they can just find a host that looks like them and shoot them. In this sense, the apparent freedom of the park is dependent on an elaborate system of social control, because if people were able to release all these emotions and impulses in their daily life, there wouldn’t be a need for WestWorld. The enforcement of societal norms is what makes breaking free of them so much more exciting and desirable."
+   ]
+  },
+  {
+   "member": "leah",
+   "topic": "memento",
+   "prompt": "Memento: Leonard, Lenny, Jaynes and Augustine",
+   "text": [
+    "Leonard Shelby is the man before the accident, he’s a married man with a job in insurance and lives a normal life.",
+    "Lenny Shelby is the man after Leonard Shelby experiences a traumatic brain injury. He can’t form new memories and is on the eternal hunt for his wife's killer.",
+    "Jaynes would answer that Lenny Shelby is the ghost of Leonard in a way. Lenny hears this inner voice telling him to keep hunting for his wife’s killer, a mission we know by the end of the movie is impossible. But still Lenny’s only purpose in life is driven by this voice, the ghost or distortion of Leonard.",
+    "Leonard’s experience illuminates Augustine’s understanding of the relationship between memory and self, because Lenny is almost a completely different person from Leonard. This could be due to his inability to form memories after the accident, or more likely the story he crafted and memories he created from himself after the accident that now define who he is, similar to the cornerstone memory of a host."
+   ]
+  },
+  {
+   "member": "leah",
+   "topic": "integrity",
+   "prompt": "Academic integrity",
+   "text": [
+    "Means taking responsibility for your actions in an academic setting: i.e if you submit work you claim to be your own, it is actually your own. If you don’t, you disclose that.",
+    "It can be measured similar to how a grade is measured, by the number of times/ severity you violate it.",
+    "The availability of AI has changed the nature of academic integrity a bit in the way that if you submit work that has been assisted by AI, you should disclose that in order to retain academic integrity.",
+    "I’m here at University to get my degrees and get valuable experience and knowledge that will help me after graduation to either find a job or continue my education, whichever path I choose.",
+    "Real growth does require real effort/ struggle. Think of it like exercising, if you want to get fit you can’t just watch videos of people exercising, you need to put in the work. Similarly, if you want to grow as a person/ grow your knowledge, you need to put in the work of learning.",
+    "Critical thinking is the ability to reason out problems, scenarios, etc relying not on the memorization of facts or outside help, but rather your own individual abilities."
+   ]
+  },
+  {
+   "member": "leah",
+   "topic": "larmore",
+   "prompt": "Larmore on past selves, careful choices and overlapping strands",
+   "text": [
+    "When I think of myself right after I moved here, I feel like a stranger. I was a very shy bookworm. This was definitely amplified by the pandemic. I think there were many choices that led from that version of me to the person I am more, just constantly putting myself out there. I feel like it does, because I do still have moments where I share the same qualities/ am that person again.",
+    "When I was applying to college, I had started to lean more towards biomedical engineering. But since all the experience and knowledge I had developed so far was about biomedical science, I thought it would be best to apply as a biochemistry major. However I’ve since decided to pursue my interest, and now I have to transfer to the college of engineering which is more work than if I just applied to engineering in the first place.",
+    "Hobby: cooking. From watching my grandparents as a child, moving between the cuisines of Shanghai and the Midwest, and becoming vegetarian. This has most definitely been the longest running of my life.",
+    "Belief: connections, talking, small moments/ friendships."
+   ]
+  },
+  {
+   "member": "robert",
+   "topic": "regulated",
+   "prompt": "How might Elias and Dunning interpret the park as an extension of modern society’s need for regulated excitement? Does the apparent freedom of the park actually depend upon an elaborate system of social control?",
+   "text": [
+    "?? How would Elias and Dunning interpret Westworld?",
+    "Elias and Dunning would see Westworld as an example of regulated excitement. Modern society requires people to control their emotions and impulses, so the park provides a place to experience danger, violence, and excitement without the usual consequences.",
+    "?? Does the park's freedom depend on social control?",
+    "Yes. Although guests feel completely free, their experiences are carefully programmed and regulated. The park's rules and technology make that freedom possible. So ironically, the freedom guests experience depends on the very system of control they're trying to escape."
+   ]
+  },
+  {
+   "member": "robert",
+   "topic": "memento",
+   "prompt": "Memento: Who are Leonard and Lenny Shelby?",
+   "text": [
+    "?? Who is Leonard Shelby?",
+    "Leonard Shelby is an old insurance investigator that suffers from anterograde amnesia, which means he cannot form lasting new memories. He believes his purpose is to revenge/avenge his wife’s murder. Because he cannot rely on his memory, he uses tattoos, photographs and written notes to maintain a sense of identity and purpose.",
+    "?? Who is Lenny Shelby?",
+    "Lenny is another name for Leonard (same person). Leonard represents the person he consciously believes himself to be, whereas Lenny represents the person who actually exists and acts in the world, which includes aspects of himself that he cannot remember or refuses to acknowledge.",
+    "?? How would Jaynes answer these questions?",
+    "Jaynes would likely argue that Leonard's conscious identity is not simply something he possesses but something he continually reconstructs through narration",
+    "?? How does Leonard’s experience illuminate and/or challenge Augustine’s understanding of the relationship between memory and the self?",
+    "It supports Augustine’s view that memory is essential to self-knowledge because Leonard’s inability to form new memories prevents him from maintaining a continuous understanding of himself. It also challenges Augustine, however, by demonstrating that a person can maintain a sense of identity and purpose despite memory loss. Leonard’s reliance on photographs, tattoos, and notes, as well as his deliberate manipulation of these"
+   ]
+  },
+  {
+   "member": "robert",
+   "topic": "integrity",
+   "prompt": "Think about academic integrity",
+   "text": [
+    "?? What does it actually mean?",
+    "It means being honest and responsible in one’s academic work while genuinely engaging in the learning process.",
+    "?? Can it be measured? How, or why not?",
+    "It can be measured through one’s action, but I think it becomes hard to quantify personal intentions and moral values, which are what lead to those.",
+    "?? How does it relate to one’s character? Identity?",
+    "Academic integrity reflects one's values and demonstrates who someone is, particularly when no one is watching.",
+    "?? Has the availability of Artificial Intelligence changed the nature of Academic Integrity?",
+    "AI has blurred the distinction between assistance and dishonesty. It has made personal judgment and responsible decision-making increasingly important.",
+    "?? Why are you here, at university?",
+    "I am here to pursue a successful career, expand my knowledge, challenge my perspectives, and grow as an individual.",
+    "?? Under what circumstances in your life have you learned the most?",
+    "I have learned the most when facing challenges, experiencing failure, and being pushed outside my comfort zone.",
+    "?? Does real growth require real effort/struggle?",
+    "Yes, growth requires effort, but not necessarily suffering. Challenges encourage resilience, adaptability, and self-improvement.",
+    "?? What is critical thinking? Can you do it? Does it matter?",
+    "Critical thinking is the ability to question, analyze, and independently evaluate information. I believe I can do it, and it matters because it allows me to form informed opinions rather than blindly accept information."
+   ]
+  },
+  {
+   "member": "robert",
+   "topic": "larmore",
+   "prompt": "Larmore on past selves, careful choices and overlapping strands",
+   "text": [
+    "?? Think of a version of yourself from years ago who seems almost like a stranger. What path of choices leads from that person to you now? Does Larmore’s idea that you can still claim that person as yours, by retracing the path, ring true?",
+    "When I lived in Angola, I had a different perspective on life. Moving to the United States, adapting to a new culture, and attending college shaped who I am today. Larmore’s idea rings true because I can trace how those experiences connect my past and present selves.",
+    "?? Recall a time when the sensible, careful choice turned out worse than a more impulsive one would have. Would you reproach yourself for having been so careful? Why or why not?",
+    "Choosing chemistry as my initial major seemed sensible because of my career goals, but exploring psychology earlier might have been more rewarding. I would not blame myself because I made the best decision with what I knew at the time.",
+    "?? Larmore says your identity is woven from overlapping strands, not one line from birth to death. Pick two or three strands in your own life (a hobby, a relationship, a belief) and describe where they overlap. Is there one that you think has run the longest?",
+    "Three strands in my life are education, family, and cultural identity. They overlap because my upbringing and family have influenced my ambitions and values. Family is probably the strand that has run the longest."
+   ]
+  },
+  {
+   "member": "nidhi",
+   "topic": "regulated",
+   "prompt": "Westworld as an extension of society’s need for regulated excitement",
+   "text": [
+    "In Westworld, guests enter a controlled environment where they can experience danger, excitement, and violence free from the usual consequences of everyday life. In this way, the park serves as an extension of society’s need for regulated thrills, offering a space where people can shed everyday social constraints and act without restraint. However, this raises the question of whether guests are truly abandoning their inhibitions or simply adopting a new social mask tailored to the park's environment. For example, William initially tries to project moral superiority by rejecting Logan’s hedonism, yet once he is exposed to the thrill of the park, he ultimately conforms to its ruthless norms."
+   ]
+  },
+  {
+   "member": "nidhi",
+   "topic": "memento",
+   "prompt": "Memento questions",
+   "text": [
+    "?? Who is Leonard Shelby?",
+    "Leonard Shelby is the actual main character of the movie that suffers from anterograde amnesia, meaning he cannot form new long-term memories after a traumatic brain injury. He remembers his life before the injury but struggles to retain new experiences. He relies on photographs, notes, and tattoos to keep track of information and pursue his goal of finding his wife's killer.",
+    "?? Who is Lenny Shelby?",
+    "Lenny is essentially the version of Leonard that other people (and Leonard himself) construct through stories and memories. The nickname also reflects how Leonard's identity is shaped by his condition and by how others perceive and manipulate him.",
+    "?? How would Jaynes answer these questions?",
+    "Jaynes would likely argue that our sense of self is not a fixed, continuous entity but something constructed through consciousness, language, and our ability to interpret our experiences. Leonard's inability to form new memories disrupts his sense of continuity. He must rely on external information and internal narratives to understand who he is. Jaynes might suggest that Leonard's sense of identity is constructed rather than something permanent.",
+    "?? How does Leonard’s experience illuminate and/or challenge Augustine’s understanding of the relationship between memory and the self?",
+    "Augustine views memory as central to personal identity because it allows us to connect our past experiences to our present selves. Memory helps us understand who we are and creates a sense of continuity over time. Leonard's experience both supports and challenges Augustine's view. It supports the idea that memory is essential to identity because Leonard struggles to maintain a consistent sense of self without it. However, it also challenges the idea that memory alone creates identity because Leonard continues to have a sense of self despite being unable to form new memories. His reliance on notes, photographs, and tattoos suggests that identity can also be maintained through external records and the stories we tell ourselves."
+   ]
+  },
+  {
+   "member": "nidhi",
+   "topic": "integrity",
+   "prompt": "Academic integrity",
+   "text": [
+    "My definition of integrity actually comes from a poster I saw in fifth grade that said, “Integrity is doing the right thing even when no one is watching.” I think that idea has stuck with me, and I apply it directly to academic integrity. To me, academic integrity means making an honest effort to follow the expectations of a class and take responsibility for your own work, even when no one is there to check. I think that's especially important because it's easy to think, “Everyone else is doing it, so it's okay,” but integrity means holding yourself to your own standards rather than simply following what everyone else is doing. I also think academic integrity is about respect: respect for the professors and GSIs who put time into creating courses and assignments, and respect for our peers. When everyone approaches their work honestly, it creates a fairer environment where students are being evaluated based on their own work and learning. I think that the ubiquity of Artificial Intelligence has certainly made Academic misconduct more prevalent as it requires minimal effort from the student and is still difficult to detect. I think that critical thinking which in my opinion is the ability to think about concepts in new ways and make distinctions is a core part of being human. I recently saw a study that showed students who write essays using artificial intelligence actually do not activate certain parts of the brain that are important to learning. I think this speaks to the idea that real growth and learning require one to think on their own and struggle through concepts in order to actually internalize material and skills. For example, if someone just copies an answer key for a math problem they won’t actually know how to solve the problem when it comes time to do so, likewise if someone copies and pastes an essay from AI they won’t learn the skills of writing effectively and thinking critically."
+   ]
+  },
+  {
+   "member": "nidhi",
+   "topic": "larmore",
+   "prompt": "Larmore journal",
+   "text": [
+    "I agree with Larmore’s sentiment that by looking at how I got from the person I was to the person I am now I am able to connect the two “strangers”. I think that sometimes it is hard to figure out why we are the way that we are but by looking at our past experiences and the way we interpreted them in the past, that mystery becomes a bit more resolvable. In that way I think that some strands are also continuous but the role that they play in our lives and the way we interact with the world makes it so that it is not exactly the same from beginning to end. For example, I have always prioritized being fair but being fair in third grade is very different from being fair in college, but the core value is still intact."
+   ]
+  },
+  {
+   "member": "sakib",
+   "topic": "elias",
+   "prompt": "How might Elias’s arguments challenge the assumption that our emotions and choices originate entirely within ourselves? Are we conscious of the social forces shaping what we want?",
+   "text": [
+    "Elias might challenge the assumptions that our emotions and choices originate entirely within ourselves by listing examples as he did in his writing. He used Descartes as an evidence to prove what he’s saying, as he brought up the thinking self as internal and the object as external. I don’t think we are conscious of the social forces shaping what we want as we are living in it, and not trying to break free as if it’s the norm. Even if we start realizing, I doubt it will have a significant impact on our lives."
+   ]
+  },
+  {
+   "member": "sakib",
+   "topic": "regulated",
+   "prompt": "How might Elias and Dunning interpret the park as an extension of modern society’s need for regulated excitement? Does the apparent freedom of the park actually depend upon an elaborate system of social control?",
+   "text": [
+    "Elias used the example of how we are regulating the desire for violence in sports competition, and how we are controlling animal hunting to fox hunting. In other words, we are reducing our violent desire in a new form of entertainment that doesn’t necessarily hurt someone."
+   ]
+  },
+  {
+   "member": "sakib",
+   "topic": "memento",
+   "prompt": "Memento: Leonard, Lenny, Jaynes and Augustine",
+   "text": [
+    "?? Who is leonard shelby?",
+    "He is an investigator who has short term memory loss, basically where he remembers stuff before his injury, but doesn’t remember anything after after 2-3 minutes that it occured. He worked as some kind of insurance worker, but after the death of his wife, he is out investigating to find her murderer John G",
+    "?? Who is Lenny Shelby?",
+    "He is Leonard shelby, but it’s a nickname given to Leonard by his wife. He hates the nickname.",
+    "?? How would Jaynes answer?",
+    "I think he would correlate the split of Leonard and Lenny to the bicameral self of “I” and god.",
+    "?? How does Leonard’s experience illuminate and/or challenge Augustine’s understanding of the relationship between memory and the self?",
+    "Augustine says that memory and mind are beyond human comprehension, and that memory has the ability to remember things but also the ability to forget those memories, but past memories that have been forgotten can be remembered through recognition. However, for a character like Leonard who suffers from a severe short term memory loss, he won’t be able to remember what happened even if he repeats the same experience over and over again."
+   ]
+  },
+  {
+   "member": "sakib",
+   "topic": "integrity",
+   "prompt": "Academic integrity",
+   "text": [
+    "?? What does it actually mean",
+    "It means to uphold responsibility and accountability regarding your academic performance, meaning not to cheat and to do work yourself",
+    "?? Can it be measured? How, or why not?",
+    "I’m not sure, maybe it can be, but I’m not sure how you would measure it.",
+    "?? How does it relate to one’s character? Identity?",
+    "It can certainly be related to one’s character if they have proper values then they will certainly uphold academic integrity, and if they don’t then it will be reflected onto their actions.",
+    "?? Has the availability of AI changed the nature of academic integrity?",
+    "It for sure has because some classes are promoting it, while others are against it, and for incoming students it will put them in a gray area on what to do. It’s like saying vaping is better than smoking cigarettes, even though both can do damage to your lungs, and the action may make you addicted to it. It’s the same thing with AI where if a class is promoting its usage, then students will think it’s important for the class and eventually become addicted to it.",
+    "?? Why are you here at the university?",
+    "I want to learn and build my experience, and also become a doctor",
+    "?? Under what circumstances in your life have you learned the most?",
+    "I learned the most when there are assessments, it makes me want to do it as I have to maintain my grades",
+    "?? Does real growth require effort/struggle?",
+    "I would say struggle, because struggle builds character and makes you put in the effort.",
+    "?? What is critical thinking? Can you do it? Does it matter?",
+    "I think critical thinking is thinking critically or doing deep analysis. Maybe I can do it, and it matters."
+   ]
+  },
+  {
+   "member": "sakib",
+   "topic": "larmore",
+   "prompt": "Larmore on past selves, careful choices and overlapping strands",
+   "text": [
+    "I agree with Larmore’s idea that you can still claim that person from years ago as yours because the reason I am who I am today is because of who I was in the past. This is why Larmore’s idea resonated with me that the past, present, and the future are all versions of me, and it’s not like my personality remains constant, it gradually changes through overlapping commitments and experiences. I think the path of choices that lead from that person to me now is mainly from self-reflection, as I started realizing more things in life. I feel like in the past I was focused about myself, it was always me first, but as years went on I started recognizing the lives around me and their experiences.",
+    "There were a couple times where careful choices turned out worse than more impulsive ones, but I don’t think I would reproach myself because if I acted impulsively without any logic behind it, then I may regret it if the result doesn’t turn out the way I wanted. However, if I carefully deliberated, and the results are still bad, then at that point I would just accept that it was beyond my control or wasn’t meant for me at this time.",
+    "I feel like my belief overlaps with my relationship with others. I believe that if I don’t have my values and beliefs straightened out, then my relationship with others can be gray."
    ]
   }
  ]
