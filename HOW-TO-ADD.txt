@@ -1,0 +1,9 @@
+BUILD 7 (Emily Kim) - how to add it to your page
+
+1. In GitHub, open your own page's .html file and click the pencil (edit) icon.
+2. Open build7-section.html, copy everything in it.
+3. Paste it inside <body>, where your other builds are.
+4. Commit changes. The site updates in about a minute.
+
+Want it to start collapsed? Change <details open> to <details>.
+Link straight to it with yourpage.html#build-7
