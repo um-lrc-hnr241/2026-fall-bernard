@@ -1,9 +1,13 @@
-BUILD 7 (Emily Kim) - how to add it to your page
+BUILD 7 - Bernard group (Leah's still to come)
 
-1. In GitHub, open your own page's .html file and click the pencil (edit) icon.
-2. Open build7-section.html, copy everything in it.
-3. Paste it inside <body>, where your other builds are.
+There is one file per person. Each one goes on THAT person's own page.
+
+For each person:
+1. In GitHub, open their page's .html file and click the pencil (edit) icon.
+2. Open their Build7-Name.html file here and copy everything in it.
+3. Paste it inside <body>, where their builds go
+   (if Build 7 replaces Builds 1/3/4/5, paste it in their place).
 4. Commit changes. The site updates in about a minute.
 
-Want it to start collapsed? Change <details open> to <details>.
-Link straight to it with yourpage.html#build-7
+Want an essay to start collapsed? Change <details open> to <details>.
+Link straight to it with theirpage.html#build-7
