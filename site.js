@@ -10,7 +10,7 @@
   function $(sel, root) { return (root || document).querySelector(sel); }
   function $all(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function titles(html) { return html.replace(/Art and Agency/g, "<em>Art and Agency</em>").replace(/Paradise Lost/g, "<em>Paradise Lost</em>"); }
+  function titles(html) { return html.replace(/Art and Agency/g, "<em>Art and Agency</em>").replace(/Paradise Lost/g, "<em>Paradise Lost</em>").replace(/Westworld/g, "<em>Westworld</em>").replace(/Memento/g, "<em>Memento</em>").replace(/Bhagavad Gita/g, "<em>Bhagavad Gita</em>"); }
   function param(name) { return new URLSearchParams(location.search).get(name) || ""; }
   var TEAM = { id: "team", name: S.team || "Team Bernard", quality: "", qualityNote: "" };
   function member(id) { return id === "team" ? TEAM : S.members.filter(function (m) { return m.id === id; })[0]; }
@@ -32,6 +32,7 @@
   }
   function para(text, q) {
     if (text.indexOf("?? ") === 0) return '<p class="subq">' + mark(titles(esc(text.slice(3))), q) + "</p>";
+    if (text.indexOf("## ") === 0) return '<h3 class="essay-head">' + mark(titles(esc(text.slice(3))), q) + "</h3>";
     if (text.indexOf("> ") === 0) return "<blockquote>" + mark(titles(esc(text.slice(2))), q) + "</blockquote>";
     if (/^[“"]/.test(text) && text.length > 300) return "<blockquote>" + mark(titles(esc(text)), q) + "</blockquote>";
     return "<p>" + mark(titles(esc(text)), q) + "</p>";
