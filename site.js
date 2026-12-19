@@ -32,6 +32,7 @@
   }
   function para(text, q) {
     if (text.indexOf("?? ") === 0) return '<p class="subq">' + mark(titles(esc(text.slice(3))), q) + "</p>";
+    if (text.indexOf("!img ") === 0) { var im = text.slice(5).split("|"); return '<figure class="essay-fig"><img src="' + esc(im[0]) + '" alt="' + esc(im[1] || "Illustration") + '" loading="lazy">' + (im[1] ? "<figcaption>" + esc(im[1]) + "</figcaption>" : "") + "</figure>"; }
     if (text.indexOf("## ") === 0) return '<h3 class="essay-head">' + mark(titles(esc(text.slice(3))), q) + "</h3>";
     if (text.indexOf("> ") === 0) return "<blockquote>" + mark(titles(esc(text.slice(2))), q) + "</blockquote>";
     if (/^[“"]/.test(text) && text.length > 300) return "<blockquote>" + mark(titles(esc(text)), q) + "</blockquote>";
@@ -206,7 +207,7 @@
     document.title = b.title + " | " + m.name + " | Team Bernard";
     var mine = S.builds.filter(function (x) { return x.member === id; }).sort(function (a, c) { return a.n - c.n; }), idx = mine.indexOf(b), prev = mine[idx - 1], next = mine[idx + 1];
     var others = S.builds.filter(function (x) { return x.n === n && x.member !== id; });
-    var words = b.paragraphs.join(" ").split(/\s+/).length;
+    var words = b.paragraphs.filter(function (t) { return t.indexOf("!img ") !== 0; }).join(" ").split(/\s+/).length;
     root.innerHTML =
       '<header><nav class="crumbs" aria-label="Breadcrumb"><a href="builds.html">Builds</a> / ' + (id === "team" ? '<a href="about.html">' + esc(m.name) + "</a>" : '<a href="member.html?id=' + id + '">' + esc(m.name) + "</a>") + " / " + esc(slotName(n)) + "</nav>" +
       "<h1>" + titles(esc(b.title)) + '</h1><p class="byline">' + (id === "team" ? "Group build by the whole team" : esc(m.name)) + ", " + esc(slotName(n)) + ", about " + Math.max(1, Math.round(words / 230)) + " min read</p>" +

@@ -191,6 +191,9 @@ figcaption { font-size: 0.9rem; color: var(--mist); margin-top: 0.75rem; }
 .essay p:first-child { text-indent: 0; }
 .essay h3.essay-head { font-size: 1.5rem; margin: 2.6rem 0 1rem; color: var(--brass); }
 .essay h3.essay-head + p { text-indent: 0; }
+.essay .essay-fig { margin: 1.5rem 0 2rem; }
+.essay .essay-fig img { display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid rgba(201,169,110,.35); }
+.essay .essay-fig figcaption { margin-top: .6rem; font-size: .9rem; opacity: .75; text-align: center; font-style: italic; }
 .essay blockquote { margin: 0 0 2rem; padding: 0 0 0 1.5rem; border-left: 2px solid var(--brass); color: var(--mist); font-size: 1.08rem; }
 .essay mark, mark { background: rgba(240,212,154,0.28); color: inherit; padding: 0 0.1em; border-radius: 2px; }
 .pager { display: flex; justify-content: space-between; gap: 1rem; max-width: var(--measure); border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1.5rem; }
